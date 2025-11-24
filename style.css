@@ -1,0 +1,90 @@
+/* GLOBAL RESET */
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  text-align: justify;
+}
+
+/* MAIN CONTAINER (The Paper Look) */
+#script-container {
+  background: white;
+  width: 100%;
+  max-width: 800px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* HEADER STYLES */
+#script-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+#script-metadata {
+  font-size: 14px;
+  color: #666;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+#script-metadata strong {
+  color: #000;
+}
+
+#script-video-link {
+  color: #d32f2f; /* YouTube Red */
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+#script-video-link:hover {
+  text-decoration: underline;
+}
+
+/* SCRIPT CONTENT STYLES */
+.script-block {
+  margin-bottom: 20px;
+}
+
+/* Scene Headings (Bold, Caps) */
+.scene-heading h3 {
+  font-family: "Courier New", Courier, monospace;
+  text-transform: uppercase;
+  background: #222;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 16px;
+  display: inline-block;
+  border-radius: 4px;
+}
+
+/* Action Lines (Italic, distinct color) */
+.action {
+  font-family: "Courier New", Courier, monospace;
+  color: #555;
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-left: 4px solid #888;
+}
+
+.cue {
+  font-weight: bold;
+  color: #000;
+}
+
+/* Narration (Standard Text) */
+.narration p {
+  font-size: 18px;
+  color: #222;
+  max-width: 65ch; /* Optimal reading width */
+}
